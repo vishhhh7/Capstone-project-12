@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Bus Booking Application</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial,sans-serif;
+    background:#f5f7fb;
+}
+
+.header{
+    background:#d84e55;
+    color:white;
+    padding:20px;
+    text-align:center;
+}
+
+.header h1{
+    font-size:38px;
+}
+
+.hero{
+    background:linear-gradient(135deg,#d84e55,#f97316);
+    padding:50px;
+    text-align:center;
+    color:white;
+}
+
+.search-box{
+    background:white;
+    width:90%;
+    max-width:1000px;
+    margin:-40px auto 0;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.2);
+}
+
+.form{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:15px;
+}
+
+input{
+    padding:15px;
+    border:1px solid #ccc;
+    border-radius:10px;
+}
+
+button{
+    background:#d84e55;
+    color:white;
+    border:none;
+    border-radius:10px;
+    font-size:16px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#c0392b;
+}
+
+.section{
+    max-width:1100px;
+    margin:40px auto;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 3px 15px rgba(0,0,0,0.1);
+    text-align:center;
+}
+
+.card h3{
+    color:#d84e55;
+    margin-bottom:10px;
+}
+
+.bus-list{
+    margin-top:30px;
+}
+
+.bus{
+    background:white;
+    padding:20px;
+    border-radius:15px;
+    margin-bottom:15px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    box-shadow:0 3px 15px rgba(0,0,0,0.1);
+}
+
+.book-btn{
+    padding:10px 20px;
+}
+
+.footer{
+    margin-top:50px;
+    background:#111827;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="header">
+    <h1>Bus Booking Application</h1>
+    <p>Deploy Bus Booking Application on AWS</p>
+</div>
+
+<div class="hero">
+    <h2>Book Bus Tickets Online</h2>
+    <p>Fast, Secure and Reliable Booking Experience</p>
+</div>
+
+<div class="search-box">
+
+<div class="form">
+
+<input type="text" placeholder="From City">
+
+<input type="text" placeholder="To City">
+
+<input type="date">
+
+<button>Search Buses</button>
+
+</div>
+
+</div>
+
+<div class="section">
+
+<h2 style="text-align:center;margin-bottom:25px;">
+Application Features
+</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Search Buses</h3>
+<p>Find available buses instantly.</p>
+</div>
+
+<div class="card">
+<h3>Seat Selection</h3>
+<p>Choose your preferred seats.</p>
+</div>
+
+<div class="card">
+<h3>Secure Booking</h3>
+<p>Quick and secure reservation process.</p>
+</div>
+
+</div>
+
+<div class="bus-list">
+
+<h2 style="margin-bottom:20px;">
+Available Buses
+</h2>
+
+<div class="bus">
+
+<div>
+<h3>Mumbai → Pune</h3>
+<p>AC Sleeper | Seats Available: 18</p>
+</div>
+
+<button class="book-btn">
+Book Now
+</button>
+
+</div>
+
+<div class="bus">
+
+<div>
+<h3>Pune → Hyderabad</h3>
+<p>Volvo AC | Seats Available: 12</p>
+</div>
+
+<button class="book-btn">
+Book Now
+</button>
+
+</div>
+
+<div class="bus">
+
+<div>
+<h3>Bangalore → Chennai</h3>
+<p>Luxury Coach | Seats Available: 9</p>
+</div>
+
+<button class="book-btn">
+Book Now
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="footer">
+
+<h3>AWS Services Used</h3>
+
+<p>
+Amazon EC2 • Amazon RDS • Application Load Balancer
+</p>
+
+<br>
+
+<p>
+Project 12 - Deploy Bus Booking Application
+</p>
+
+<p>
+Developed By: Vishakha Mantalwad
+</p>
+
+</div>
+
+</body>
+</html>
