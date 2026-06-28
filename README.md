@@ -1,4 +1,4 @@
-# Deploy Bus Booking Application on AWS
+# Deploy Bus Booking Application on AWS 
 
 ## Overview
 
